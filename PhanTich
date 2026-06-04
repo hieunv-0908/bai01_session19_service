@@ -1,0 +1,7 @@
+Nguyen nhan: ACCESS_TOKEN_EXPIRATION_MS ban dau duoc dat la 30 giay (TimeUnit.SECONDS.toMillis(30)),
+nen token het han som sau 30s. Yeu cau nghiep vu la 15 phut.
+
+Thay doi: Dat ACCESS_TOKEN_EXPIRATION_MS = TimeUnit.MINUTES.toMillis(15) de token het han sau 15 phut.
+
+Da them mot main demonstration trong TokenService de in issued/expiry va xac nhan lifetime = 15 phut.
+
